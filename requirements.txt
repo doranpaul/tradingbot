@@ -1,12 +1,4 @@
-os
-threading
-coinbase.rest
-time
+coinbase-advanced-py
 pandas
 ta
-asyncio
-coinbase.websocket
-json
-signal
-uuid
-dotenv
+python-dotenv
